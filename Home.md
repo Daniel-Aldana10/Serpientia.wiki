@@ -1,4 +1,4 @@
-# Snake Arena: Serpentia
+# Snake Arena: Serpientia
 
 ## Autor
 Daniel Aldana
@@ -43,6 +43,7 @@ Snake Arena transforma el concepto tradicional en una plataforma multijugador co
 
 ### Arquitectura del Sistema
 
+https://miro.com/app/board/uXjVInOGQFM=/
 
 ### Tecnologías Propuestas
 
@@ -61,7 +62,7 @@ Snake Arena transforma el concepto tradicional en una plataforma multijugador co
 
 **Criterios de Aceptación**:
 - [ ] El usuario puede ingresar un nombre de usuario de 3-15 caracteres alfanuméricos
-- [ ] El sistema valida que el nombre de usuario no esté en uso y tambien el correo electronico
+- [ ] El sistema valida que el nombre de usuario no esté en uso y también el correo electrónico
 - [ ] El usuario recibe confirmación visual del registro exitoso
 - [ ] El usuario es redirigido automáticamente al lobby principal
 - [ ] El sistema guarda el usuario en la base de datos
@@ -87,7 +88,7 @@ Snake Arena transforma el concepto tradicional en una plataforma multijugador co
 **Criterios de Aceptación**:
 - [ ] El usuario puede seleccionar el modo de juego (Competitivo, Equipos, Colaborativo)
 - [ ] El usuario puede establecer el número máximo de jugadores (2-4)
-- [ ] El usuario puede configurar el objetivo de puntuación (50-200 puntos)
+- [ ] El usuario puede configurar el objetivo de puntuación 
 - [ ] La sala se crea inmediatamente y aparece en el lobby
 - [ ] El creador de la sala se convierte automáticamente en el host
 
@@ -112,7 +113,7 @@ Snake Arena transforma el concepto tradicional en una plataforma multijugador co
 **Criterios de Aceptación**:
 - [ ] El jugador controla su serpiente con las teclas de dirección (↑↓←→)
 - [ ] La serpiente se mueve continuamente en la dirección seleccionada
-- [ ] Al recolectar una fruta, la serpiente crece un segmento y gana 1 punto
+- [ ] Al recolectar una fruta, la serpiente crece un segmento y gana x puntos
 - [ ] Las frutas aparecen aleatoriamente cada 2-3 segundos
 - [ ] El marcador se actualiza en tiempo real para todos los jugadores
 - [ ] La partida termina cuando un jugador alcanza el objetivo o todos menos uno son eliminados
@@ -135,7 +136,7 @@ Snake Arena transforma el concepto tradicional en una plataforma multijugador co
 - **Para** obtener ventajas sobre mis rivales
 
 **Criterios de Aceptación**:
-- [ ] Los power-ups aparecen aleatoriamente en el mapa cada 15-20 segundos
+- [ ] Los power-ups aparecen aleatoriamente en el mapa cada x segundos
 - [ ] Existen 3 tipos de power-ups: Velocidad (5 seg), Escudo (3 seg), Bomba (uso inmediato)
 - [ ] El power-up se activa automáticamente al ser recolectado
 - [ ] Los efectos visuales indican claramente qué power-up está activo
@@ -163,7 +164,7 @@ Snake Arena transforma el concepto tradicional en una plataforma multijugador co
 **Criterios de Aceptación**:
 - [ ] La partida termina cuando se cumple el objetivo o solo queda un jugador vivo
 - [ ] Se muestra una pantalla de resultados con estadísticas de todos los jugadores
-- [ ] Las estadísticas incluyen: puntos obtenidos, frutas recolectadas, tiempo sobrevivido
+- [ ] Las estadísticas incluyen: puntos obtenidos y frutas recolectadas
 - [ ] Se declara un ganador claramente visible
 - [ ] Los jugadores pueden volver al lobby o iniciar una nueva partida
 
