@@ -31,7 +31,7 @@
 - **Para** iniciar una partida con configuraciones específicas
 
 **Criterios de Aceptación**:
-- [ ] El usuario puede seleccionar el modo de juego (Competitivo, Equipos, Colaborativo)
+- [ ] El usuario puede seleccionar el modo de juego (Competitivo, Equipos)
 - [ ] El usuario puede establecer el número máximo de jugadores (2-4)
 - [ ] El usuario puede configurar el objetivo de puntuación 
 - [ ] La sala se crea inmediatamente y aparece en el lobby
@@ -59,7 +59,7 @@
 - [ ] El jugador controla su serpiente con las teclas de dirección (↑↓←→)
 - [ ] La serpiente se mueve continuamente en la dirección seleccionada
 - [ ] Al recolectar una fruta, la serpiente crece un segmento y gana x puntos
-- [ ] Las frutas aparecen aleatoriamente cada 2-3 segundos
+- [ ] Las frutas aparecen aleatoriamente y siempre hay 5
 - [ ] El marcador se actualiza en tiempo real para todos los jugadores
 - [ ] La partida termina cuando un jugador alcanza el objetivo o todos menos uno son eliminados
 
@@ -87,21 +87,7 @@
 - [ ] Los efectos visuales indican claramente qué power-up está activo
 - [ ] Solo puede estar activo un power-up por serpiente a la vez
 
-
-**HU-008: Chat Rápido**
-- **Como** jugador en cualquier modo
-- **Quiero** comunicarme rápidamente con otros jugadores
-- **Para** coordinar estrategias o expresar emociones
-
-**Criterios de Aceptación**:
-- [ ] El jugador puede enviar mensajes predefinidos con shortcuts de teclado
-- [ ] Los mensajes incluyen: "¡Ayuda!" (H), "¡Bien hecho!" (B), "¡Ve allí!" (V)
-- [ ] Los mensajes aparecen como burbujas sobre las serpientes por 3 segundos
-- [ ] Los mensajes son visibles para todos los jugadores en la partida
-- [ ] Los mensajes no interfieren con el control de la serpiente
-
-
-**HU-009: Fin de Partida**
+**HU-008: Fin de Partida**
 - **Como** jugador
 - **Quiero** ver los resultados de la partida claramente
 - **Para** entender mi desempeño y el de otros jugadores
@@ -113,7 +99,7 @@
 - [ ] Se declara un ganador claramente visible
 - [ ] Los jugadores pueden volver al lobby o iniciar una nueva partida
 
-**HU-010: Retorno al Lobby**
+**HU-009: Retorno al Lobby**
 - **Como** jugador que terminó una partida
 - **Quiero** regresar al lobby fácilmente
 - **Para** unirme a otra partida o crear una nueva sala
@@ -125,7 +111,7 @@
 - [ ] El estado del lobby se actualiza para mostrar al jugador como disponible
 
 
-**HU‑011: Visualizar Perfil con Estadísticas Básicas**
+**HU‑010: Visualizar Perfil con Estadísticas Básicas**
 - **Como** jugador
 - **Quiero** acceder a mi perfil de usuario desde el lobby
 - **Para** consultar mis estadísticas generales y ver mi progreso
