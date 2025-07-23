@@ -7,9 +7,8 @@
 
 **Criterios de Aceptación**:
 - [ ] El usuario puede ingresar un nombre de usuario de 3-15 caracteres alfanuméricos
-- [ ] El sistema valida que el nombre de usuario no esté en uso y también el correo electrónico
+- [ ] El sistema valida que el nombre de usuario no esté en uso 
 - [ ] El usuario recibe confirmación visual del registro exitoso
-- [ ] El usuario es redirigido automáticamente al lobby principal
 - [ ] El sistema guarda el usuario en la base de datos
 
 **HU-002: Acceso al Lobby**
@@ -75,31 +74,17 @@
 - [ ] El jugador eliminado puede observar el resto de la partida
 - [ ] Los demás jugadores son notificados visualmente de la eliminación
 
-**HU-007: Power-ups Básicos**
-- **Como** jugador en modo competitivo
-- **Quiero** usar power-ups estratégicamente
-- **Para** obtener ventajas sobre mis rivales
-
-**Criterios de Aceptación**:
-- [ ] Los power-ups aparecen aleatoriamente en el mapa cada x segundos
-- [ ] Existen 3 tipos de power-ups: Velocidad (5 seg), Escudo (3 seg), Bomba (uso inmediato)
-- [ ] El power-up se activa automáticamente al ser recolectado
-- [ ] Los efectos visuales indican claramente qué power-up está activo
-- [ ] Solo puede estar activo un power-up por serpiente a la vez
-
-**HU-008: Fin de Partida**
+**HU-007: Fin de Partida**
 - **Como** jugador
 - **Quiero** ver los resultados de la partida claramente
 - **Para** entender mi desempeño y el de otros jugadores
 
 **Criterios de Aceptación**:
 - [ ] La partida termina cuando se cumple el objetivo o solo queda un jugador vivo
-- [ ] Se muestra una pantalla de resultados con estadísticas de todos los jugadores
-- [ ] Las estadísticas incluyen: puntos obtenidos y frutas recolectadas
-- [ ] Se declara un ganador claramente visible
+- [ ] Las estadísticas incluyen: puntos obtenidos 
 - [ ] Los jugadores pueden volver al lobby o iniciar una nueva partida
 
-**HU-009: Retorno al Lobby**
+**HU-008: Retorno al Lobby**
 - **Como** jugador que terminó una partida
 - **Quiero** regresar al lobby fácilmente
 - **Para** unirme a otra partida o crear una nueva sala
@@ -107,11 +92,11 @@
 **Criterios de Aceptación**:
 - [ ] Existe un botón "Volver al Lobby" visible en la pantalla de resultados
 - [ ] Al hacer clic, el jugador regresa inmediatamente al lobby principal
-- [ ] La sala de juego se limpia automáticamente si todos los jugadores se van
+- [ ] La sala de juego se elimina automáticamente si todos los jugadores se van
 - [ ] El estado del lobby se actualiza para mostrar al jugador como disponible
 
 
-**HU‑010: Visualizar Perfil con Estadísticas Básicas**
+**HU‑009: Visualizar Perfil con Estadísticas Básicas**
 - **Como** jugador
 - **Quiero** acceder a mi perfil de usuario desde el lobby
 - **Para** consultar mis estadísticas generales y ver mi progreso
@@ -125,5 +110,4 @@
     Puntaje total acumulado,
     Mejor puntuación en una sola partida.
 - [ ] Los datos se obtienen del histórico de partidas de la base de datos y se actualizan en tiempo real tras cada partida.
-- [ ] La interfaz muestra los valores en texto y con gráficas sencillas (por ejemplo, un pequeño gráfico de barras para comparativo de puntuaciones).
 - [ ] Hay un botón “Cerrar” o “Volver al lobby” para regresar rápidamente.
